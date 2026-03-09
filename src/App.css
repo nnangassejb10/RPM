@@ -5,6 +5,38 @@
   text-align: center;
 }
 
+/* Hero Section Styles */
+section {
+  /* Optimisation pour Safari */
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* Parallaxe effect sur desktop */
+@media (min-width: 768px) {
+  section[style*="backgroundImage"] {
+    background-attachment: fixed;
+    -webkit-background-attachment: fixed;
+  }
+}
+
+/* Optimisation pour mobile - désactiver le parallaxe */
+@media (max-width: 767px) {
+  section[style*="backgroundImage"] {
+    background-attachment: scroll;
+    background-size: cover;
+    min-height: 100vh;
+  }
+}
+
+/* Réduction des mouvements pour les utilisateurs qui le préfèrent */
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
 .logo {
   height: 6em;
   padding: 1.5em;

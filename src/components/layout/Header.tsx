@@ -22,8 +22,8 @@ const Header = () => {
         <Link to="/" className="flex items-center gap-3">
           <img src={logoRpm} alt="Logo RPM" className="h-10 w-10 object-contain md:h-12 md:w-12" />
           <div className="flex flex-col">
-            <span className="font-display text-lg font-bold leading-tight text-foreground md:text-xl">RPM</span>
-            <span className="hidden text-[10px] leading-tight text-muted-foreground md:block">Rassemblement pour le Mali</span>
+            <span className="font-display text-lg font-bold leading-tight text-foreground md:text-xl">Rassemblement pour la Patrie et la Modernité</span>
+            <span className="hidden text-[10px] leading-tight text-muted-foreground md:block">Démocratie · Développement · Équité   — Ensemble bâtissons l'avenir de notre nation</span>
           </div>
         </Link>
 

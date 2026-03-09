@@ -21,7 +21,7 @@ const Historique = () => {
             transition={{ delay: 0.2 }}
             className="mx-auto mt-4 max-w-xl text-white/80"
           >
-            Depuis sa fondation, le RPM porte les aspirations du peuple malien
+            Depuis sa fondation, le RPM porte les aspirations du peuple gabonais vers un avenir de progrès, de justice et de prospérité partagée. Découvrez les moments clés qui ont façonné notre parcours.
           </motion.p>
         </div>
       </section>

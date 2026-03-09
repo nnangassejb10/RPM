@@ -1,6 +1,6 @@
 export const stats = [
   { label: "Adhérents", value: 45000, suffix: "+" },
-  { label: "Villes couvertes", value: 150, suffix: "" },
+  { label: "Villes couvertes", value: 30, suffix: "+" },
   { label: "Provinces", value: 9, suffix: "/9" },
   { label: "Couverture nationale", value: 100, suffix: "%" },
 ];
@@ -36,27 +36,27 @@ export const organizationSlides = [
 export const newsArticles = [
   {
     id: "1",
-    title: "Le RPM lance sa campagne nationale de sensibilisation",
-    excerpt: "Une grande initiative pour rapprocher le parti des citoyens dans toutes les provinces du pays.",
-    category: "Politique",
-    date: "2026-02-15",
-    image: "/placeholder.svg",
+    title: "Hommage au Dr Marcel ELoi Rahandi Chambrier : un leader visionnaire et engagé",
+    excerpt: "Le RPM rend hommage au Dr Marcel ELoi Rahandi Chambrier, pour son dévouement et sa vision qui ont façonné notre nation.",
+    category: "Hommage",
+    date: "2025-11-27",
+    image: "/images/eloi.jpg",
   },
   {
     id: "2",
-    title: "Congrès extraordinaire : les nouvelles résolutions adoptées",
-    excerpt: "Le parti a adopté plusieurs résolutions majeures lors de son dernier congrès extraordinaire.",
-    category: "Congrès",
-    date: "2026-02-10",
-    image: "/placeholder.svg",
+    title: "Hommage au Patriote Jules Esdras Mouhoulouolou",
+    excerpt: "Triste nouvelle que celle de la disparition brutale du secrétaire national, Jules Esdras Mouhouloulou à la suite d'un accident de la circulation survenu dans la nuit du 13 février 2026.",
+    category: "Nécrologie",
+    date: "2026-02-14",
+    image: "/images/jules.jpg",
   },
   {
     id: "3",
-    title: "Formation des jeunes cadres du parti",
-    excerpt: "Un programme ambitieux pour former la prochaine génération de leaders politiques responsables.",
-    category: "Formation",
-    date: "2026-02-05",
-    image: "/placeholder.svg",
+    title: "Crise de l'éducation : le RPM appelle à la responsabilité et denonce une manipulation",
+    excerpt: "Face à la crise de l'éducation, le RPM appelle à la responsabilité de tous les acteurs et dénonce une manipulation politique visant à diviser le pays.",
+    category: "Éducation",
+    date: "2026-02-03",
+    image: "/images/PRESI-INTERIM.jpeg",
   },
   {
     id: "4",
@@ -107,16 +107,23 @@ export const communiques = [
 ];
 
 export const historyEvents = [
-  { year: "2001", title: "Fondation du RPM", description: "Création du Rassemblement pour le Mali par Ibrahim Boubacar Keïta, avec une vision d'unité nationale et de progrès social." },
-  { year: "2002", title: "Premières élections", description: "Participation aux premières élections législatives avec une représentation significative dans plusieurs circonscriptions." },
-  { year: "2007", title: "Consolidation nationale", description: "Le parti étend son réseau à travers les 9 provinces et renforce ses structures locales dans plus de 50 villes." },
-  { year: "2013", title: "Victoire historique", description: "Le candidat du RPM remporte l'élection présidentielle avec une large majorité, marquant un tournant dans l'histoire du parti." },
-  { year: "2018", title: "Réélection et continuité", description: "Confirmation de la confiance populaire avec une seconde victoire présidentielle et un programme ambitieux de développement." },
-  { year: "2023", title: "Renouveau du parti", description: "Nouvelle direction, nouvelles ambitions. Le RPM se restructure pour répondre aux défis contemporains." },
+  { year: "2017", title: "Fondation du RPM", description: "Création du Rassemblement pour la Patrie et la Modernité par Barro Chambrier, avec une vision d'unité nationale et de progrès social." },
+  { year: "2020", title: "Le RPM DE Barro Chambrier célèbre ses 3 ans d'existence", description: "C'est le jour, jeudi 9 juillet 2020 que se sont célébrés les trois ans d'existence du Rassemblement pour la patrie et la modernité (RPM)." },
+  { year: "2022", title: "Barro Chambrier est réelu à la tête de son parti", description: "Alexandre Barro Chambrier est réélu à la tête de son parti, marquant la continuité de son leadership et de sa vision politique." },
+  { year: "2023", title: "Presidentielle 2023 : Alexandre Barro Chambrier, candidat du RPM à la presidentielle 2023", description: "À l’issue de son deuxième congrès extraordinaire, le Rassemblement pour la Patrie et la Modernité a investi son président pour concourir à l’élection prévue cette année." },
+  { year: "2023", title: "Le Rassemblement pour la Patrie et la Modernité rejoint la plateforme Alternance 2023", description: "Le Rassemblement pour la Patrie et la Modernité rejoint la plateforme Alternance 2023, constituée de plusieurs candidats de l’opposition, afin de former un bloc et désigner un candidat unique pour l’élection présidentielle de 2023." },
+  { year: "2024", title: "Nomination du président fondateur du Rassemblement pour la Patrie et la Modernité au gouvernement de la transition : Jean Robert Goulongana assure l’intérim du parti", description: "Le président fondateur du Rassemblement pour la Patrie et la Modernité a été nommé vice-Premier ministre, ministre de la Planification et de la Prospective au sein du gouvernement de la transition. L’intérim de la présidence du parti sera assuré par Monsieur Jean Robert Goulongana" },
   { year: "2026", title: "Cap vers l'avenir", description: "Le RPM poursuit sa mission avec une vision renouvelée, portée par une nouvelle génération de leaders engagés." },
 ];
 
 export const provinces = [
-  "Kinshasa", "Kongo-Central", "Kwilu", "Mai-Ndombe",
-  "Équateur", "Mongala", "Nord-Ubangi", "Sud-Ubangi", "Tshuapa",
+  "Estuaire",
+  "Haut-Ogooué",
+  "Moyen-Ogooué",
+  "Ngounié",
+  "Nyanga",
+  "Ogooué-Ivindo",
+  "Ogooué-Lolo",
+  "Ogooué-Maritime",
+  "Woleu-Ntem",
 ];

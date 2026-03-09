@@ -13,11 +13,11 @@ const Footer = () => {
               <img src={logoRpm} alt="Logo RPM" className="h-12 w-12 object-contain brightness-0 invert" />
               <div>
                 <h3 className="font-display text-xl font-bold">RPM</h3>
-                <p className="text-xs opacity-80">Rassemblement pour le Mali</p>
+                <p className="text-xs opacity-80">Rassemblement pour la Patrie et la Modernité</p>
               </div>
             </div>
             <p className="text-sm leading-relaxed opacity-80">
-              Unité, Justice, Progrès — Ensemble pour bâtir l'avenir de notre nation.
+              Démocratie - Développement - Équité
             </p>
           </div>
 
@@ -46,13 +46,13 @@ const Footer = () => {
             <h4 className="mb-4 font-display text-sm font-semibold uppercase tracking-wider">Contact</h4>
             <ul className="space-y-3 text-sm">
               <li className="flex items-center gap-2 opacity-80">
-                <MapPin size={14} /> Bamako, Mali
+                <MapPin size={14} /> Libreville, Gabon
               </li>
               <li className="flex items-center gap-2 opacity-80">
-                <Phone size={14} /> +223 00 00 00 00
+                <Phone size={14} /> +241 XX XX XX XX
               </li>
               <li className="flex items-center gap-2 opacity-80">
-                <Mail size={14} /> contact@rpm-mali.org
+                <Mail size={14} /> contact@rpm.ga
               </li>
             </ul>
           </div>
@@ -80,7 +80,7 @@ const Footer = () => {
         </div>
 
         <div className="mt-10 border-t border-background/10 pt-6 text-center text-xs opacity-60">
-          <p>© {new Date().getFullYear()} RPM — Rassemblement pour le Mali. Tous droits réservés.</p>
+          <p>© {new Date().getFullYear()} RPM — Rassemblement pour la Patrie et la Modernité. Tous droits réservés.</p>
           <p className="mt-1">Mentions légales · Politique de confidentialité</p>
         </div>
       </div>
